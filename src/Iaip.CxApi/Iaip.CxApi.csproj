@@ -3,7 +3,7 @@
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
-    <InformationalVersion>2026.10.20</InformationalVersion>
+    <InformationalVersion>2026.11.17</InformationalVersion>
   </PropertyGroup>
 
   <ItemGroup>
