@@ -1,4 +1,5 @@
-﻿using Microsoft.Data.SqlClient;
+﻿using Iaip.CxApi.Utilities;
+using Microsoft.Data.SqlClient;
 using Microsoft.VisualBasic.CompilerServices;
 using System.Data;
 
