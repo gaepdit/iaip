@@ -5118,6 +5118,8 @@ Public Class ISMPTestReports
     End Sub
     Private Sub LoadUserPermissions()
         Try
+            tsbDelete.Enabled = Not ReportClosed
+
             If Not (AccountFormAccess(69, 1) = "1" OrElse
                 AccountFormAccess(69, 2) = "1" OrElse AccountFormAccess(69, 3) = "1" OrElse
                 AccountFormAccess(69, 4) = "1" OrElse
@@ -8551,6 +8553,8 @@ Public Class ISMPTestReports
     End Sub
 
     Private Sub ClearTestReportData()
+        If ReportClosed Then Return
+
         Dim diag As DialogResult = MessageBox.Show("This will clear all data from this test report. Are you sure you want to proceed?", "Delete all data", MessageBoxButtons.YesNo, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button2)
 
         If diag = DialogResult.Yes Then
